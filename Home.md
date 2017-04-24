@@ -15,10 +15,10 @@ Supported:
 * Division checks
 * Parameter and local variable namespacing
 * Pointers
+* Out- and inout-parameters
 
 Upcoming (in rough order of intended implementation):
 
-* Out- and inout-parameters
 * Arrays
 * Discriminated records
 * Variant records
