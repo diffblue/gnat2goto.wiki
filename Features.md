@@ -6,6 +6,9 @@ Supported:
   * User-defined ranges
   * Range checks
   * Overflow checks
+* Float Type
+  * Currently only literally the `Float` type,
+    support for additional float types will be added when needed
 * Basic record types
 * If-then-else
 * While loops
