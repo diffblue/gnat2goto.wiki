@@ -20,9 +20,7 @@ short overview of the structure of GOTO programs. In short, the output of the
 `Tree_Walk` routine is a `Symbol_Table` containing global variables, functions,
 types etc representing the same semantics as the original Ada program. The
 contents of this symbol table are then output as a `.json_symtab` file which can
-be read by the `cbmc` program (as of now this requires a patch to cbmc that will
-hopefully be part of mainline cbmc, right now it can be found
-[here](https://github.com/NlightNFotis/cbmc/tree/external_parser_support_rebased)).
+be read by the `cbmc` program.
 
 ## Data structures
 
